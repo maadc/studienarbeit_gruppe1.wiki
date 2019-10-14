@@ -22,4 +22,12 @@ Accounts werden noch erstellt -> bliad
 20 Issues wurden erstellt
 Erweiterbar mit Powerups und Menüeinstellungen
 ## Elm
-## Sonstiges
+### Lesematerial
+https://www.it-talents.de/blog/it-talents/was-ist-funktionale-programmierung-wann-setze-ich-sie-ein
+https://www.youtube.com/watch?v=XPCbANdzHAI
+https://www.tutorialspoint.com/elm/index.htm
+
+### Pläne
+Nächster Termin: 28.10 entweder 17.30 Uni oder TelKo
+
+Jeder schaut sich ELM an. Notiert sich Fragen und Inhalte für PPP.
