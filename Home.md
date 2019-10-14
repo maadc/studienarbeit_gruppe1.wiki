@@ -1,4 +1,4 @@
 # Welcome to the studienarbeit_gruppe1 wiki!
 
 Mitarbeiter:
-Lena, Lisa (Elisabet), Markus, Luis
+Lena, Lisa (Elisabeth), Markus, Luis
