@@ -38,5 +38,5 @@ Luis, Lena: JavaScript +1
 ## Besprechung mit ProductOwner
 Schätzung mit Fibonacci - Erklärung
 
-4 neue Issuies erstellt
+4 neue Issues erstellt
 
