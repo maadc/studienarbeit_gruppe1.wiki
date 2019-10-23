@@ -35,4 +35,7 @@ Jeder schaut sich ELM an. Notiert sich Fragen und Inhalte für PPP.
 # 1. Sprint-Kickoff 23.10.2019
 ## Skillsets
 Luis, Lena: JavaScript +1
-##  
+## Besprechung mit ProductOwner
+Schätzung mit Fibonacci - Erklärung
+4 neue Issuies erstellt
+
