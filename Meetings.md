@@ -85,3 +85,7 @@ Schätzung mit Fibonacci - Erklärung
 
 ## Aktualisierung der Progress-Übersicht (Projects>Progress)
 Issues und Unterpunkte erstellt
+
+## To-Do bis Montag 28.10
+Potentielle Web-Techniken recherchieren
+Elm - Referatsvorlage
