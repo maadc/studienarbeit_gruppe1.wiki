@@ -83,3 +83,5 @@ Schätzung mit Fibonacci - Erklärung
 ## Nächste Termine
 31.10.2019 10.30 Uhr -> Skype
 
+##Aktualisierung der Progress-Übersicht (Projects>Progress)
+Issues und Unterpunkte erstell
