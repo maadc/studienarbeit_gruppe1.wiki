@@ -33,4 +33,5 @@ Nächster Termin: 28.10 entweder 17.30 Uni oder TelKo
 Jeder schaut sich ELM an. Notiert sich Fragen und Inhalte für PPP.
 
 # 1. Spring-Kickoff 23.10.2019
-##
+## Skillsets
+Luis, Lena: JavaScript +1
