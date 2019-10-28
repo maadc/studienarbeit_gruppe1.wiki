@@ -39,3 +39,6 @@ Luis, Lena: JavaScript +1
 Schätzung mit Fibonacci - Erklärung
 
 4 neue Issues erstellt
+
+# 1. Sprint - Planning Meeting 28.10.2019
+## 
