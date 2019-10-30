@@ -16,7 +16,7 @@ Markus: Unbegabt (Mit Bundstriftenüber den Rand malend)
 Lisa, Luis: Gifs und Photoshop angenehm
 Lena: Passt! <- bekommt Input
 ## GitHub
-Accounts werden noch erstellt -> bliad
+Accounts werden noch erstellt
 
 ### Issues für Projekt anlegen
 20 Issues wurden erstellt
