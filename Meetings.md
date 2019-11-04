@@ -49,3 +49,12 @@ Schätzung mit Fibonacci - Erklärung
 * Branches angelegt
 * ToDos im Sprint verteilt
 ## ELM - Referat
+
+# 1. Sprint - Planning Meeting 04.11.2019
+Lena: JavaScript +1
+## Referat 
+* besprochen
+* ergänzt
+## Sprint besprochen
+* akutellen Stand
+* Issues 
