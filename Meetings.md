@@ -51,6 +51,7 @@ Schätzung mit Fibonacci - Erklärung
 ## ELM - Referat
 
 # 1. Sprint - Meeting 04.11.2019
+## Skillsets
 Lena: JavaScript +1
 ## Referat 
 * besprochen
