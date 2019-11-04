@@ -40,7 +40,7 @@ Schätzung mit Fibonacci - Erklärung
 
 4 neue Issues erstellt
 
-# 1. Sprint - Planning Meeting 28.10.2019
+# 1. Sprint - Meeting 28.10.2019
 ## Framework festgelegt
 => kein Framework
 ## Vorstellungsrunde
@@ -50,7 +50,7 @@ Schätzung mit Fibonacci - Erklärung
 * ToDos im Sprint verteilt
 ## ELM - Referat
 
-# 1. Sprint - Planning Meeting 04.11.2019
+# 1. Sprint - Meeting 04.11.2019
 Lena: JavaScript +1
 ## Referat 
 * besprochen
