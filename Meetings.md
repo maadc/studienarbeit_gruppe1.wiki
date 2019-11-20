@@ -59,3 +59,7 @@ Lena: JavaScript +1
 ## Sprint besprochen
 * akutellen Stand
 * Issues 
+
+3. Sprint Meeting 20.11.2019
+Farbgestaltung besprochen
+https://color.adobe.com/de/search?q=gaming
