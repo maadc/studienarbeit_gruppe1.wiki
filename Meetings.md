@@ -60,6 +60,15 @@ Lena: JavaScript +1
 * akutellen Stand
 * Issues 
 
-3. Sprint Meeting 20.11.2019
-Farbgestaltung besprochen
-https://color.adobe.com/de/search?q=gaming
+# 2. Sprint Meeting 06.11.2019
+## Nächsten Sprint besprochen
+* Ball-Logik
+* PongBar-Logik
+## Scrum-Poker
+
+# 2. Sprint - Meeting 18.11.2019
+## Ergebnisse besprochen/vorgestellt
+
+# 3. Sprint Meeting 20.11.2019
+## Farbgestaltung besprochen
+*https://color.adobe.com/de/search?q=gaming
