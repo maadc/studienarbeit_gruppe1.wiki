@@ -32,7 +32,7 @@ Nächster Termin: 28.10 entweder 17.30 Uni oder TelKo
 
 Jeder schaut sich ELM an. Notiert sich Fragen und Inhalte für PPP.
 
-# 1. Sprint-Kickoff 23.10.2019
+# 1. Sprint-Kickoff 23.10.2019  -- mit Herrn Hörauf
 ## Skillsets
 Luis, Lena: JavaScript +1
 ## Besprechung mit ProductOwner
@@ -60,7 +60,7 @@ Lena: JavaScript +1
 * akutellen Stand
 * Issues 
 
-# 2. Sprint Meeting 06.11.2019
+# 2. Sprint Meeting 06.11.2019  -- mit Herrn Hörauf
 ## Nächsten Sprint besprochen
 * Ball-Logik
 * PongBar-Logik
@@ -69,6 +69,6 @@ Lena: JavaScript +1
 # 2. Sprint - Meeting 18.11.2019
 ## Ergebnisse besprochen/vorgestellt
 
-# 3. Sprint Meeting 20.11.2019
+# 3. Sprint Meeting 20.11.2019  -- mit Herrn Hörauf
 ## Farbgestaltung besprochen
 *https://color.adobe.com/de/search?q=gaming
