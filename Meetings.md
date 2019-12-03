@@ -69,6 +69,17 @@ Lena: JavaScript +1
 # 2. Sprint - Meeting 18.11.2019
 ## Ergebnisse besprochen/vorgestellt
 
-# 3. Sprint Meeting 20.11.2019  -- mit Herrn Hörauf
+# 3. Sprint Meeting 20.11.2019  -- ohne Herrn Hörauf
 ## Farbgestaltung besprochen
 *https://color.adobe.com/de/search?q=gaming
+
+# 3. Sprint Meeting 03.12.2019  
+## Features morgen und besprechen
+## Erklärung: Wie werden Features eingebaut
+
+Siehe [Wiki-Artikel](https://github.com/maadc/studienarbeit_gruppe1/wiki/Ein-neues-Feature-einbauen)
+
+## Neue Issues für den nächsten Sprint vorschlagen
+
+
+
