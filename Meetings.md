@@ -81,5 +81,13 @@ Siehe [Wiki-Artikel](https://github.com/maadc/studienarbeit_gruppe1/wiki/Ein-neu
 
 ## Neue Issues für den nächsten Sprint vorschlagen
 
+# Gruppenarbeit in der Vorlesung 12.12.2019
+## Tests für verschiedene Funktionen schreiben
+Luis Javascript +3
+Lena Javascript +2
+## Geschwindigkeitsanzeige des Balls anzeigen
+## Timer Refactoring
+
+
 
 
