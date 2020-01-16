@@ -38,8 +38,7 @@ Wir haben uns dafür entschieden, Visual Studio Code als Editor für unser Proje
 ### 2.Sprint 06.11.2019 – 20.11.2019	
 In diesem Sprint ging es uns darum die beiden Hauptkomponenten unseres Spiels zu entwickeln. Hierbei haben wir uns in zwei Gruppen mit jeweils zwei Personen aufgeteilt.
 Ein Team kümmerte sich um die Ball Logik und das andere Team kümmerte sich um die Pongbar Logik. Jedes Teammitglied versuchte eigenständig eine Lösung zu entwickeln. Abschließend setzten sich die beiden Teammitglieder zusammen und bauten aus Ihren Lösungen eine gemeinsame Version. Diese Version wurde danach dem gesamten Team vorgestellt und gemeinsam mit diesem überarbeitet. Danach wurden Sie in unseren Masterbranch hinzugefügt.  
-* **HTML Elemente mit position absolute** 	
-positionieren → einheitlicher Style der HTML Elemente → Bewegung einfacher möglich → unabhängig von float
+* **HTML Elemente mit position absolute	positionieren** → einheitlicher Style der HTML Elemente → Bewegung einfacher möglich → unabhängig von float
 * **Powerpoint Präsentation Elm erstellen**	
 * **Farbanpassung**
 * **Pongbar Logik:**		
@@ -97,5 +96,18 @@ Töne für das Abprallen des Balles, ein kleiner Jingle für den Spielstart, sow
 Zu Beginn: 440 Survivor <br>
 Die Survivor sollten reduziert werden durch eine höhere Testabdeckung <br>
 Später: 260 Survivor
+
+### Abweichungen vom normalen Scrum Prozess:
+**Sprint Review:** <br>
+In dem Sprint Review Meeting mit unserem PO haben wir gemeinsam die Ergebnisse des vergangenen Sprints besprochen. Dabei wurden Verbesserungen vorgeschlagen, welche nach der Besprechung umgesetzt wurden. Jedoch gilt der Sprint in einem Scrum Prozess nach dem Sprint Review offiziell als beendet und es werden neue Issues bearbeitet. In unserem Scrum Prozess mussten die Änderungen aus dem vorherigen Sprint im neuen Sprint umgesetzt werden. Dies sollte normalerweise nicht so sein.
+
+**Daily Scrum Meeting:** <br>
+Desweiteren wird in einem normalen Scrum Prozess täglich ein Daily Scrum Meeting abgehalten. Dort gibt jedes Teammitglied ein kurzes Update über seinen aktuellen Arbeitsstand, seine momentane Aufgabe und welche Probleme bei Ihm auftreten. Diese Art von Meetings haben bei uns nicht stattgefunden. Wir haben in einem gemeinsamen Gespräch nach dem Sprint Review die Aufgaben für den neuen Sprint untereinander verteilt. Somit konnte jeder seine Aufgabe bis kurz vor dem nächsten Sprint Review eigenständig bearbeiten. Die Teammitglieder standen jedoch täglich in Kontakt und haben sich bei Fragen gegenseitig unterstützt.
+
+**Scrummaster und Team:** <br>
+Im klassischen Scrum Prozess setzt das Team die geforderte Aufgabe um und der Scrummaster sorgt dafür, dass die Scrum Methode angewendet wird. Außerdem übernimmt der Scrummaster eine moderierende Rolle und räumt Impediments aus dem Weg.
+Bei uns gab es jedoch keine strikte Trennung zwischen dem Scrummaster und dem Team. Markus hat in unserer Gruppe sowohl die Rolle des Scrummasters als auch die Rolle eines Teammitgliedes übernommen.
+Insgesamt haben wir einige Eigenschaften des klassischen Scrum Prozesses auf unser Projekt angewendet und darauf angepasst. Wir haben uns zuerst mit den wesentlichen und wichtigen Issues auseinander gesetzt, sodass wir zum Ende jedes Sprints immer ein vorzeigbares Produkt abliefern konnten. Somit ist unser Spiel zum Ende des Projekts ein spielbares, testgetriebenes Pongbar Game ohne störende Bugs geworden. Features wie PowerUps, neue Levels oder ein aufwendiges Design waren in dem Zeitraum leider nicht mehr möglich.
+
 
 
