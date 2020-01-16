@@ -22,27 +22,27 @@
 * Erstellen der Issues für das Game
 
 ### 1.Sprint 23.10.2019 – 06.11.2019
-* Deployment<br>
+* **Deployment**<br>
 Wo kann unser Spiel später aufgerufen werden?<br>
 http://sta.schranz.io
-* Festlegen einer Technik 	
-Nachdem wir uns die Vor- und Nachteile der verschiedenen Frameworks angesehen haben, haben wir uns dafür entschieden **keines der vorgestellten Frameworks** für unser Spiel zu verwenden. Wir wollten in unserem Projekt den Fokus darauf legen unsere **JavaScript** Kenntnisse anzuwenden und zu verbessern.
-* Programmierumgebung festlegen 	
+* **Festlegen einer Technik**	
+Nachdem wir uns die Vor- und Nachteile der verschiedenen Frameworks angesehen haben, haben wir uns dafür entschieden keines der vorgestellten Frameworks für unser Spiel zu verwenden. Wir wollten in unserem Projekt den Fokus darauf legen unsere JavaScript Kenntnisse anzuwenden und zu verbessern.
+* **Programmierumgebung festlegen**
 Wir haben uns dafür entschieden, Visual Studio Code als Editor für unser Projekt zu verwenden. Damit wir alle auf einer selben Basis beginnen haben wir gemeinsam den Editor auf unseren PCs installiert und Branches angelegt.
-* Entwicklung eines Designspikes mit Hilfe von HTML und CSS   
-* Ball, Pongbar, Spielfeld, Timer und Zeitanzeige wurden mit Hilfe von HTML und CSS erstellt.
-* Semantik verbessert
-* Erstellung des Elm Referats 	
+* **Entwicklung eines Designspikes** <br> mit Hilfe von HTML und CSS   
+* **Ball, Pongbar, Spielfeld, Timer und Zeitanzeige** <br>wurden mit Hilfe von HTML und CSS erstellt.
+* **Semantik verbessert**
+* **Erstellung des Elm Referats** 	
  	
  	
 ### 2.Sprint 06.11.2019 – 20.11.2019	
 In diesem Sprint ging es uns darum die beiden Hauptkomponenten unseres Spiels zu entwickeln. Hierbei haben wir uns in zwei Gruppen mit jeweils zwei Personen aufgeteilt.
 Ein Team kümmerte sich um die Ball Logik und das andere Team kümmerte sich um die Pongbar Logik. Jedes Teammitglied versuchte eigenständig eine Lösung zu entwickeln. Abschließend setzten sich die beiden Teammitglieder zusammen und bauten aus Ihren Lösungen eine gemeinsame Version. Diese Version wurde danach dem gesamten Team vorgestellt und gemeinsam mit diesem überarbeitet. Danach wurden Sie in unseren Masterbranch hinzugefügt.  
-* HTML Elemente mit position absolute 	
+* **HTML Elemente mit position absolute** 	
 positionieren → einheitlicher Style der HTML Elemente → Bewegung einfacher möglich → unabhängig von float
-* Powerpoint Präsentation Elm erstellen 	
-* Farbanpassung
-* Pongbar Logik: 		
+* **Powerpoint Präsentation Elm erstellen**	
+* **Farbanpassung**
+* **Pongbar Logik:**		
 Erstellung eines keysDown Objektes
 Ein Eventslistener überprüft, ob in dem keysDown Objekt ein keyDown Stattfindet und somit ein Keycode abgefragt wird und dieser den Boolean Wert True ausgibt. 	
 Wird der Keycode im Keydown Objekt nicht mehr abgefragt da die Taste nicht mehr gedrückt wird, dann wird der Boolean Wert auf false gesetzt und der Keycode wird aus dem Objekt gelöscht.
@@ -52,45 +52,50 @@ Zudem wird in der Funktion CalculatePosition die Begrenzung des oberen und des u
 
 
 ### 3.Sprint 20.11.2019 – 04.12.2019
-* Rundenneustart 
-* Timer
-* Ball abprallen <br>	
+* **Rundenneustart**
+* **Timer**
+* **Ball abprallen** <br>	
 In diesem Sprint ging es darum das Spiel durch kleine Features aufzupeppen und spielbar zu machen. Außerdem wurden Probleme der Balllogik in diesem Sprint nochmal überarbeitet. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br> 
 * **Ball Reset und Random Angle Funktion**<br>
 -BallReset: Wenn der Ball die linke oder rechte Wand berührt, wird er in die Mitte des Spielfelds gesetzt und erhält einen zufälligen Winkel aus der Funktion calcRandomAngle()
 -calcRandomAngle: Die Funktion berechnet eine zufällige ganze Zahl, die zwischen 30 und 330 liegt. Zahlen zwischen 160 und 200 werden ebenfalls ausgeschlossen, um zu verhindern, dass der Ball einfach nur senkrecht nach oben oder unten fliegt. <br>
 * **Zählerfunktion** <br>
+Erstellung einer Zählerfunktion, durch das Erstellen zweier Funktionen, welche jeweils die Punktzahl 	der beiden Spieler berechnet. Die Funktionen werden immer dann ausgeführt, wenn der Ball die linke oder rechte Seite des Spielfelds berührt.
 Zählerfunktion links: wenn der Ball 	den linken Rand des Spielfelds berührt, dann wird in der Balllogik die Funktion countPointRight();aufgerufen. Dadurch wird der Punktestand links +1 erhöht. 		
 Zählerfunktion rechts: wenn der Ball den rechten Rand des Spielfelds berührt, dann wird in der Balllogik die Funktion countPointLeft(); aufgerufen. Dadurch wird der Punktestand links +1 erhöht. 	
-* Erstellung einer Zählerfunktion, durch das Erstellen zweier Funktionen, welche jeweils die Punktzahl 	der beiden Spieler berechnet.
-* Die Funktionen werden immer dann ausgeführt, wenn der Ball die linke oder rechte Seite des Spielfelds berührt
  	
  	
-4.Sprint 04.12.2019 – 18.12.2019
-●	Refactoring Pongbar.js Code
-●	Erstellung von Tests für Pongbar Js 		
-Testen der calculatePosition 	Funktion.
-Untere und Obere Begrenzung wird 	getestet
-●	Geschwindigkeit anpassen:
-- Die Funktion “speedIncrease” wird 5-Mal pro Sekunde aufgerufen und erhöht die Ballgeschwindigkeit um 1. Wenn der Ball beim Rundenneustart zu schnell ist (>700), verringert die Funktion “ballSlowdown” die Geschwindigkeit.
-- Verzögerter Rundenstart: Wenn in der Balllogik der Fall der Wandberührung links oder rechts eintrifft, wird die Variable “ballMoving” auf false gesetzt und nach einer Sekunde wieder zurück auf “true”. Dadurch steht der Ball nach dem Aufruf von ballReset() für eine Sekunde in der Mitte still.
-- Geschwindigkeitsanzeige: Einblendung am unteren Spielfeldrand implementiert, die die aktuelle Ballgeschwindigkeit anzeigt.
-- Starttext: Vor Spielstart wird auf dem Spielfeld der Satz “Press Space To Start” angezeigt. Dieser verschwindet, wenn das Spiel beginnt.
-Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche keine Bugs mehr enthält und sauberen Code beinhaltet. Deshalb hatten wir die folgenden Issues für diesen Sprint festgelegt.
-●	Js Dateien aufteilen 	
+### 4.Sprint 04.12.2019 – 18.12.2019
+* **Refactoring Pongbar.js Code**
+* **Erstellung von Tests für Pongbar Js**	
+* **Testen der calculatePosition Funktion.** <br>
+Untere und Obere Begrenzung wird getestet
+* **Geschwindigkeit anpassen:**
+Die Funktion “speedIncrease” wird 5-Mal pro Sekunde aufgerufen und erhöht die Ballgeschwindigkeit um 1. Wenn der Ball beim Rundenneustart zu schnell ist (>700), verringert die Funktion “ballSlowdown” die Geschwindigkeit.
+* **Verzögerter Rundenstart:** <br>Wenn in der Balllogik der Fall der Wandberührung links oder rechts eintrifft, wird die Variable “ballMoving” auf false gesetzt und nach einer Sekunde wieder zurück auf “true”. Dadurch steht der Ball nach dem Aufruf von ballReset() für eine Sekunde in der Mitte still.
+* **Geschwindigkeitsanzeige:** <br>
+Einblendung am unteren Spielfeldrand implementiert, die die aktuelle Ballgeschwindigkeit anzeigt.
+* **Starttext:** <br>
+Vor Spielstart wird auf dem Spielfeld der Satz “Press Space To Start” angezeigt. Dieser verschwindet, wenn das Spiel beginnt.
+
+* **Js Dateien aufteilen**	
  	
-●	Refactoring 	
- 	
-●	Wiki Dokumentation 	
- 	
-●	Spielstart bei drücken der Maustaste oder der Leertaste 	
-5.Sprint 18.12.2019 – 15.01.2019
-●	Pongbar Bugfix
-●	einheitliches Koordinatensystem
-●	Implementierung CI- Server
-●	Töne/Sound:
--	Töne für das Abprallen des Balles, ein kleiner Jingle für den Spielstart, sowie ein kurzer Loop / Song als Hintergrundmusik wurden erstellt / komponiert.
--	Die Töne wurden über HTML implementiert und werden in Javascript über die Funktion “playSound” mit einem jeweiligen Keyword abgespielt.
-●	Hintergrund
-●	Wiki Dokumentation
+* **Wiki Dokumentation**<br> 	
+Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche keine Bugs mehr enthält und sauberen Code beinhaltet. Deshalb hatten wir die folgenden Issues für diesen Sprint festgelegt. 	
+
+
+### 5.Sprint 18.12.2019 – 15.01.2019
+* **Pongbar Bugfix**
+* **einheitliches Koordinatensystem**
+* **Implementierung CI- Server**
+* **Töne/Sound:** <br>
+Töne für das Abprallen des Balles, ein kleiner Jingle für den Spielstart, sowie ein kurzer Loop / Song als Hintergrundmusik wurden erstellt / komponiert.
+<br>Die Töne wurden über HTML implementiert und werden in Javascript über die Funktion “playSound” mit einem jeweiligen Keyword abgespielt.
+* **Hintergrund**
+* **Wiki Dokumentation**
+* **Stryker:**<br>
+Zu Beginn: 440 Survivor <br>
+Die Survivor sollten reduziert werden durch eine höhere Testabdeckung <br>
+Später: 260 Survivor
+
 
