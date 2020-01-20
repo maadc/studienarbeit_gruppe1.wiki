@@ -113,7 +113,8 @@ Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche k
 * **Töne/Sound:** <br>
 Töne für das Abprallen des Balles, ein kleiner Jingle für den Spielstart, sowie ein kurzer Loop / Song als Hintergrundmusik wurden erstellt / komponiert.
 <br>Die Töne wurden über HTML implementiert und werden in Javascript über die Funktion “playSound” mit einem jeweiligen Keyword abgespielt.
-* **Hintergrund**
+* **Hintergrund** <br>
+CSS Keyframe Animation eines farbigen divs.
 * **Stryker:**<br>
 Zu Beginn: 440 Survivor <br>
 Die Survivor sollten reduziert werden durch eine höhere Testabdeckung <br>
