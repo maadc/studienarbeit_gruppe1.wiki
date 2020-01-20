@@ -24,9 +24,9 @@
 * **Deployment**<br>
 Wo kann unser Spiel später aufgerufen werden?<br>
 http://sta.schranz.io
-* **Festlegen einer Technik**	
+* **Festlegen einer Technik**	<br>
 Nachdem wir uns die Vor- und Nachteile der verschiedenen Frameworks angesehen haben, haben wir uns dafür entschieden keines der vorgestellten Frameworks für unser Spiel zu verwenden. Wir wollten in unserem Projekt den Fokus darauf legen unsere JavaScript Kenntnisse anzuwenden und zu verbessern.
-* **Programmierumgebung festlegen**
+* **Programmierumgebung festlegen**<br>
 Wir haben uns dafür entschieden, Visual Studio Code als Editor für unser Projekt zu verwenden. Damit wir alle auf einer selben Basis beginnen haben wir gemeinsam den Editor auf unseren PCs installiert und Branches angelegt.
 * **Entwicklung eines Designspikes** <br> mit Hilfe von HTML und CSS   
 * **Ball, Pongbar, Spielfeld, Timer und Zeitanzeige** <br>wurden mit Hilfe von HTML und CSS erstellt.
@@ -37,31 +37,31 @@ Wir haben uns dafür entschieden, Visual Studio Code als Editor für unser Proje
 ### 2.Sprint 06.11.2019 – 20.11.2019	
 In diesem Sprint ging es uns darum die beiden Hauptkomponenten unseres Spiels zu entwickeln. Hierbei haben wir uns in zwei Gruppen mit jeweils zwei Personen aufgeteilt.
 Ein Team kümmerte sich um die Ball Logik und das andere Team kümmerte sich um die Pongbar Logik. Jedes Teammitglied versuchte eigenständig eine Lösung zu entwickeln. Abschließend setzten sich die beiden Teammitglieder zusammen und bauten aus Ihren Lösungen eine gemeinsame Version. Diese Version wurde danach dem gesamten Team vorgestellt und gemeinsam mit diesem überarbeitet. Danach wurden Sie in unseren Masterbranch hinzugefügt.  
-* **HTML Elemente mit position absolute	positionieren** → einheitlicher Style der HTML Elemente → Bewegung einfacher möglich → unabhängig von float
+* **HTML Elemente mit position absolute	positionieren** <br>→ einheitlicher Style der HTML Elemente<br> → Bewegung einfacher möglich <br>→ unabhängig von float
 * **Powerpoint Präsentation Elm erstellen**	
 * **Farbanpassung**
-* **Pongbar Logik:**		
+* **Pongbar Logik:**<br>		
 Erstellung eines keysDown Objektes <br>
 Ein Eventslistener überprüft, ob in dem keysDown Objekt ein keyDown stattfindet und somit ein Keycode abgefragt wird und dieser den Boolean Wert true ausgibt. 	
 Wird der Keycode im Keydown Objekt nicht mehr abgefragt da die Taste nicht mehr gedrückt wird, dann wird der Boolean Wert auf false gesetzt und der Keycode wird aus dem Objekt gelöscht.
 In der checkedPressedKeys Funktion werden die verschiedenen Keycodes bzw. Keycodekombinationen abgefragt. 	
 Wird eine der If/If else Anweisungen ausgeführt so wird die calculatePosition Funktion aufgerufen und der neue Position Wert der Pongbars berechnet. 		
 Zudem wird in der Funktion calculatePosition die Begrenzung des oberen und des unteren Rands abgefragt.
-* **Ball Logik:**
+* **Ball Logik:**<br>
 Die Grundfunktion der BallLogic wurde entwickelt. <br>
 Für verschiedene Berührungsfälle ändert sich jeweils der Richtungswinkel des Balls.
 Falls der Ball die obere/untere Wand oder die zwei PongBars berührt, spiegelt sich der Richtungswinkel. Falls er die linke/rechte Wand berührt, wird ein Rundenneustart ausgelöst. Falls der Ball keinen der Fälle erfüllt, befindet sich der Ball im Spiel und bewegt sich in seinem Richtungswinkel weiter.
-* **GameLoop:**
+* **GameLoop:**<br>
 GameLoop wird alle 0 Sekunden, also so oft wie möglich aufgerufen und simuliert dabei ähnlich wie bei einem Film, eine Abfolge an Bewegungen.
 Um die Ballbewegung unabhängig von der Rechenleistung zu erhalten, ist die Variable frametime entstanden. Für die Ballbewegung wird eine bestimmte Anzahl an Pixel pro Durchlauf mit der Variable frametime multipliziert.
 Dadurch bewegt sich das Objekt in einem Frame mal schneller und mal langsamer um schwankende fps auszugleichen. So ist die hinterlegte Strecke nach 1 Sekunde auf allen Rechnern gleich. [Siehe devindie HTML 5 Spiel programmieren](https://www.devindie.de/artikel/51/html-5-spiel-programmieren-%28live-demo%29/?site=77)
-* **Testumgebung:**
+* **Testumgebung:**<br>
 Das erste Test file wurde erstellt und die ersten Funktionen getestet.
 
 ### 3.Sprint 20.11.2019 – 04.12.2019
-In diesem Sprint ging es darum das Spiel durch kleine Features aufzupeppen und spielbar zu machen. <br>
+In diesem Sprint ging es darum das Spiel um weitere Funktionen zu erweitern und spielbar zu machen. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br>
 * **Ball abprallen** <br>	
-Probleme der Balllogik wurden in diesem Sprint nochmal überarbeitet. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br> 
+Probleme der Balllogik wurden in diesem Sprint nochmal überarbeitet.  <br> 
 * **Timer** <br>
 Die Timer Funktion die während des Games die Zeit hochzählt wurde erstellt.
 * **Ball Reset und Random Angle Funktion**<br>
