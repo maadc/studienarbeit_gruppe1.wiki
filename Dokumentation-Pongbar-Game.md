@@ -55,6 +55,7 @@ Falls der Ball die obere/untere Wand oder die zwei PongBars berührt, spiegelt s
 * **GameLoop:**
 GameLoop wird alle 0 Sekunden, also so oft wie möglich aufgerufen und simuliert dabei ähnlich wie bei einem Film, eine Abfolge an Bewegungen.
 Um die Ballbewegung unabhängig von der Rechenleistung zu erhalten, ist die Variable frametime entstanden. Für die Ballbewegung wird eine bestimmte Anzahl an Pixel pro Durchlauf mit der Variable frametime multipliziert.
+Dadurch bewegt sich das Objekt in einem Frame mal schneller und mal langsamer um schwankende fps auszugleichen. So ist die hinterlegte Strecke nach 1 Sekunde auf allen Rechnern gleich.
 * **Testumgebung:**
 Das erste Test file wurde erstellt und die ersten Funktionen getestet.
 
