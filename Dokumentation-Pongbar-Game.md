@@ -95,11 +95,12 @@ Die setTime Funktion setzt die Minuten und Sekunden zusammen.
 Zusätzlich wurde in diesem Sprint hinzugefügt, dass sowohl der Timer als auch der Ball erst bei Drücken der Leertaste oder bei Klick ins Spielfeld starten.	
 
 * **Browserify** <br>
-
+[Browserify](http://browserify.org) ist ein nodejs-Plugin bündelt unsere JavaScript-Dateien in einer bundle.js-Datei. So müssen wir unserer HTML-Datei nur ein Script einfügen.
 * **Test DOM Manipulation** <br>
-
+Nach vielen Experimenten mit jest und JSDOM, endlich erfolgreich Tests geschrieben.
 * **getterDOM/setterDOM implementiert** <br>
- 	
+Statt viele `document.getElementById()` haben wir alle DOM-Abfragen und -Manipulationen ausgegliedert. getterDOM holt alle HTML-Objekte. setterDOM verändert die HTML-Stile der einzelnen Objekte.
+Diese Ausgliederung behebt viele Test-Probleme. Jest konnte alle HTML-Objekte nicht finden und lieferte ein undefiend. Wir können nun die Funktionen "mocken" und simulieren so angepasste Test-Objekte.	
 <br> 	
 Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche keine Bugs mehr enthält und sauberen Code beinhaltet. Deshalb hatten wir die folgenden Issues für diesen Sprint festgelegt. 	
 
