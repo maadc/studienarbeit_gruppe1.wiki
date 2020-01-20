@@ -106,7 +106,6 @@ Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche k
 
 ### 5.Sprint 18.12.2019 – 15.01.2019
 * **Pongbar Bugfix**
-* **einheitliches Koordinatensystem**
 * **Implementierung CI- Server**
 * **Töne/Sound:** <br>
 Töne für das Abprallen des Balles, ein kleiner Jingle für den Spielstart, sowie ein kurzer Loop / Song als Hintergrundmusik wurden erstellt / komponiert.
