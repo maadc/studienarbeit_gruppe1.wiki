@@ -88,7 +88,13 @@ Einblendung am unteren Spielfeldrand implementiert, die die aktuelle Ballgeschwi
 * **Starttext:** <br>
 Vor Spielstart wird auf dem Spielfeld der Satz “Press Space To Start” angezeigt. Dieser verschwindet, wenn das Spiel beginnt.
 
-* **Js Dateien aufteilen**	
+* **Js Dateien aufteilen**
+* **Timer Aktualisierung** <br>
+Die Timer Funktion besteht aus einer Hauptfunktion startCounter die aus dem main.js aufgerufen wird um erst bei Klick zu starten. 
+Diese Funktion ruft die timeLoop Funktion auf wenn timerRunning false ist. 
+Die Funktion timeLoop definiert die Varibale dif und loopt durch das Aufrufen der Funktion setTime den Timer jede Sekunde.
+Die setTime Funktion setzt die Minuten und Sekunden zusammen. 
+Zusätzlich wurde in diesem Sprint hinzugefügt, dass sowohl der Timer als auch der Ball erst bei Drücken der Leertaste oder bei Klick ins Spielfeld starten.	
  	
 * **Wiki Dokumentation**<br> 	
 Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche keine Bugs mehr enthält und sauberen Code beinhaltet. Deshalb hatten wir die folgenden Issues für diesen Sprint festgelegt. 	
@@ -98,13 +104,6 @@ Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche k
 * **Pongbar Bugfix**
 * **einheitliches Koordinatensystem**
 * **Implementierung CI- Server**
-* **Timer Aktualisierung** <br>
-Die Timer Funktion besteht aus einer Hauptfunktion startCounter die aus dem main.js aufgerufen wird um erst bei Klick zu starten. 
-Diese Funktion ruft die timeLoop Funktion auf wenn timerRunning false ist. 
-Die Funktion timeLoop definiert die Varibale dif und loopt durch das Aufrufen der Funktion setTime den Timer jede Sekunde.
-Die setTime Funktion setzt die Minuten und Sekunden zusammen. 
-Zusätzlich wurde in diesem Sprint hinzugefügt, dass sowohl der Timer als auch der Ball erst bei Drücken der Leertaste oder bei Klick ins Spielfeld starten.
-
 * **Töne/Sound:** <br>
 Töne für das Abprallen des Balles, ein kleiner Jingle für den Spielstart, sowie ein kurzer Loop / Song als Hintergrundmusik wurden erstellt / komponiert.
 <br>Die Töne wurden über HTML implementiert und werden in Javascript über die Funktion “playSound” mit einem jeweiligen Keyword abgespielt.
