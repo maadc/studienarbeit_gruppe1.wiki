@@ -1,3 +1,0 @@
-# Vorstellungsrunde
-
-____PRIVATE____
