@@ -95,8 +95,14 @@ Diese Funktion ruft die timeLoop Funktion auf wenn timerRunning false ist.
 Die Funktion timeLoop definiert die Varibale dif und loopt durch das Aufrufen der Funktion setTime den Timer jede Sekunde.
 Die setTime Funktion setzt die Minuten und Sekunden zusammen. 
 Zusätzlich wurde in diesem Sprint hinzugefügt, dass sowohl der Timer als auch der Ball erst bei Drücken der Leertaste oder bei Klick ins Spielfeld starten.	
+
+* **Browserify** <br>
+
+* **Test DOM Manipulation** <br>
+
+* **getterDOM/setterDOM implementiert** <br>
  	
-* **Wiki Dokumentation**<br> 	
+<br> 	
 Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche keine Bugs mehr enthält und sauberen Code beinhaltet. Deshalb hatten wir die folgenden Issues für diesen Sprint festgelegt. 	
 
 
