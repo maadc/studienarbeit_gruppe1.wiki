@@ -4,7 +4,7 @@
 * Der Code ist fertiggestellt und in dem Versionierungssystem Github eingespielt
 * Die Dokumentation wurde im Wiki stets aktualisiert
 * Coding Guidlines und Standards wurden eingehalten. Wir hatten uns vorher darauf geeinigt mit Vanilla Java Script zu arbeiten. Das hat jeder während des gesamten Projekts eingehalten. 
-* Es sind keine kritischen Bugs mehr offen 
+* Das Spiel ist funktionsfähig
 * Es wurden Tests für den geschriebenen Code durchgeführt 
 
 ### Definition of Ready:
