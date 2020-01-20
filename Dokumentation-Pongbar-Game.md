@@ -86,7 +86,7 @@ Einblendung am unteren Spielfeldrand implementiert, die die aktuelle Ballgeschwi
 Vor Spielstart wird auf dem Spielfeld der Satz “Press Space To Start” angezeigt. Dieser verschwindet, wenn das Spiel beginnt.
 
 * **Js Dateien aufteilen**
-* **Timer Aktualisierung** <br>
+* **Refactoring timer.js** <br>
 Die Timer Funktion besteht aus einer Hauptfunktion startCounter die aus dem main.js aufgerufen wird um erst bei Klick zu starten. 
 Diese Funktion ruft die timeLoop Funktion auf wenn timerRunning false ist. 
 Die Funktion timeLoop definiert die Varibale dif und loopt durch das Aufrufen der Funktion setTime den Timer jede Sekunde.
