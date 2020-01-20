@@ -59,17 +59,19 @@ Um die Ballbewegung unabhängig von der Rechenleistung zu erhalten, ist die Vari
 Das erste Test file wurde erstellt und die ersten Funktionen getestet.
 
 ### 3.Sprint 20.11.2019 – 04.12.2019
-* **Timer** <br>
-Die Timer Funktion die während des Games die Zeit hochzählt wurde erstellt.
 * **Ball abprallen** <br>	
 In diesem Sprint ging es darum das Spiel durch kleine Features aufzupeppen und spielbar zu machen. Außerdem wurden Probleme der Balllogik in diesem Sprint nochmal überarbeitet. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br> 
+* **Timer** <br>
+Die Timer Funktion die während des Games die Zeit hochzählt wurde erstellt.
 * **Ball Reset und Random Angle Funktion**<br>
 -BallReset: Wenn der Ball die linke oder rechte Wand berührt, wird er in die Mitte des Spielfelds gesetzt und erhält einen zufälligen Winkel aus der Funktion calcRandomAngle() <br>
 -calcRandomAngle: Die Funktion berechnet eine zufällige ganze Zahl, die zwischen 30 und 330 liegt. Zahlen zwischen 160 und 200 werden ebenfalls ausgeschlossen, um zu verhindern, dass der Ball einfach nur senkrecht nach oben oder unten fliegt. <br>
 * **Zählerfunktion** <br>
-Erstellung einer Zählerfunktion, durch das Erstellen zweier Funktionen, welche jeweils die Punktzahl 	der beiden Spieler berechnet. Die Funktionen werden immer dann ausgeführt, wenn der Ball die linke oder rechte Seite des Spielfelds berührt.
+Erstellung einer Zählerfunktion, durch das Erstellen zweier Funktionen, welche jeweils die Punktzahl der beiden Spieler berechnet. Die Funktionen werden immer dann ausgeführt, wenn der Ball die linke oder rechte Seite des Spielfelds berührt.
 Zählerfunktion links: wenn der Ball 	den linken Rand des Spielfelds berührt, dann wird in der Balllogik die Funktion countPointRight();aufgerufen. Dadurch wird der Punktestand links +1 erhöht. 		
-Zählerfunktion rechts: wenn der Ball den rechten Rand des Spielfelds berührt, dann wird in der Balllogik die Funktion countPointLeft(); aufgerufen. Dadurch wird der Punktestand links +1 erhöht. 	
+Zählerfunktion rechts: wenn der Ball den rechten Rand des Spielfelds berührt, dann wird in der Balllogik die Funktion countPointLeft(); aufgerufen. Dadurch wird der Punktestand links +1 erhöht. 
+* **JSDOM** <br>
+Eine Simulation der HTML-Struktur wurde implementiert.	
  	
  	
 ### 4.Sprint 04.12.2019 – 18.12.2019
