@@ -59,8 +59,9 @@ Dadurch bewegt sich das Objekt in einem Frame mal schneller und mal langsamer um
 Das erste Test file wurde erstellt und die ersten Funktionen getestet.
 
 ### 3.Sprint 20.11.2019 – 04.12.2019
+In diesem Sprint ging es darum das Spiel durch kleine Features aufzupeppen und spielbar zu machen. <br>
 * **Ball abprallen** <br>	
-In diesem Sprint ging es darum das Spiel durch kleine Features aufzupeppen und spielbar zu machen. Außerdem wurden Probleme der Balllogik in diesem Sprint nochmal überarbeitet. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br> 
+Probleme der Balllogik wurden in diesem Sprint nochmal überarbeitet. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br> 
 * **Timer** <br>
 Die Timer Funktion die während des Games die Zeit hochzählt wurde erstellt.
 * **Ball Reset und Random Angle Funktion**<br>
