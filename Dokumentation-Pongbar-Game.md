@@ -42,12 +42,12 @@ Ein Team kümmerte sich um die Ball Logik und das andere Team kümmerte sich um 
 * **Powerpoint Präsentation Elm erstellen**	
 * **Farbanpassung**
 * **Pongbar Logik:**		
-Erstellung eines keysDown Objektes
-Ein Eventslistener überprüft, ob in dem keysDown Objekt ein keyDown Stattfindet und somit ein Keycode abgefragt wird und dieser den Boolean Wert True ausgibt. 	
+Erstellung eines keysDown Objektes <br>
+Ein Eventslistener überprüft, ob in dem keysDown Objekt ein keyDown stattfindet und somit ein Keycode abgefragt wird und dieser den Boolean Wert true ausgibt. 	
 Wird der Keycode im Keydown Objekt nicht mehr abgefragt da die Taste nicht mehr gedrückt wird, dann wird der Boolean Wert auf false gesetzt und der Keycode wird aus dem Objekt gelöscht.
 In der checkedPressedKeys Funktion werden die verschiedenen Keycodes bzw. Keycodekombinationen abgefragt. 	
-Wird einer der If/If else Anweisungen ausgeführt so wird die calculatePosition Funktion aufgerufen und der neue Position Wert der Pongbars berechnet. 		
-Zudem wird in der Funktion CalculatePosition die Begrenzung des oberen und des unteren Rands abgefragt.
+Wird eine der If/If else Anweisungen ausgeführt so wird die calculatePosition Funktion aufgerufen und der neue Position Wert der Pongbars berechnet. 		
+Zudem wird in der Funktion calculatePosition die Begrenzung des oberen und des unteren Rands abgefragt.
 
 
 ### 3.Sprint 20.11.2019 – 04.12.2019
