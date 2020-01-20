@@ -48,10 +48,17 @@ Wird der Keycode im Keydown Objekt nicht mehr abgefragt da die Taste nicht mehr 
 In der checkedPressedKeys Funktion werden die verschiedenen Keycodes bzw. Keycodekombinationen abgefragt. 	
 Wird eine der If/If else Anweisungen ausgeführt so wird die calculatePosition Funktion aufgerufen und der neue Position Wert der Pongbars berechnet. 		
 Zudem wird in der Funktion calculatePosition die Begrenzung des oberen und des unteren Rands abgefragt.
-
+* **Ball Logik:**
+Die Grundfunktion der BallLogic wurde entwickelt. <br>
+Für verschiedene Berührungsfälle ändert sich jeweils der Richtungswinkel des Balls.
+Falls der Ball die obere/untere Wand oder die zwei PongBars berührt, spiegelt sich der Richtungswinkel. Falls er die linke/rechte Wand berührt, wird ein Rundenneustart ausgelöst. Falls der Ball keinen der Fälle erfüllt, befindet sich der Ball im Spiel und bewegt sich in seinem Richtungswinkel weiter.
+* **GameLoop:**
+GameLoop wird alle 0 Sekunden, also so oft wie möglich aufgerufen und simuliert dabei ähnlich wie bei einem Film, eine Abfolge an Bewegungen.
+Um die Ballbewegung unabhängig von der Rechenleistung zu erhalten, ist die Variable frametime entstanden. Für die Ballbewegung wird eine bestimmte Anzahl an Pixel pro Durchlauf mit der Variable frametime multipliziert.
+* **Testumgebung:**
+Das erste Test file wurde erstellt und die ersten Funktionen getestet.
 
 ### 3.Sprint 20.11.2019 – 04.12.2019
-* **Rundenneustart**
 * **Timer**
 * **Ball abprallen** <br>	
 In diesem Sprint ging es darum das Spiel durch kleine Features aufzupeppen und spielbar zu machen. Außerdem wurden Probleme der Balllogik in diesem Sprint nochmal überarbeitet. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br> 
