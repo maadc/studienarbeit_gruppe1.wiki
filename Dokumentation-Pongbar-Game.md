@@ -78,9 +78,7 @@ Eine Simulation der HTML-Struktur wurde implementiert.
 ### 4.Sprint 04.12.2019 – 18.12.2019
 * **Refactoring Pongbar.js Code**
 * **Erstellung von Tests für Pongbar Js**	
-* **Testen der calculatePosition Funktion.** <br>
-Untere und Obere Begrenzung wird getestet
-* **Geschwindigkeit anpassen:**
+* **Geschwindigkeit anpassen:**<br>
 Die Funktion “speedIncrease” wird 5-Mal pro Sekunde aufgerufen und erhöht die Ballgeschwindigkeit um 1. Wenn der Ball beim Rundenneustart zu schnell ist (>700), verringert die Funktion “ballSlowdown” die Geschwindigkeit.
 * **Verzögerter Rundenstart:** <br>Wenn in der Balllogik der Fall der Wandberührung links oder rechts eintrifft, wird die Variable “ballMoving” auf false gesetzt und nach einer Sekunde wieder zurück auf “true”. Dadurch steht der Ball nach dem Aufruf von ballReset() für eine Sekunde in der Mitte still.
 * **Geschwindigkeitsanzeige:** <br>
