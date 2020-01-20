@@ -77,7 +77,6 @@ Eine Simulation der HTML-Struktur wurde implementiert.
  	
 ### 4.Sprint 04.12.2019 – 18.12.2019
 * **Refactoring Pongbar.js Code**
-* **Erstellung von Tests für Pongbar Js**	
 * **Geschwindigkeit anpassen:**<br>
 Die Funktion “speedIncrease” wird 5-Mal pro Sekunde aufgerufen und erhöht die Ballgeschwindigkeit um 1. Wenn der Ball beim Rundenneustart zu schnell ist (>700), verringert die Funktion “ballSlowdown” die Geschwindigkeit.
 * **Verzögerter Rundenstart:** <br>Wenn in der Balllogik der Fall der Wandberührung links oder rechts eintrifft, wird die Variable “ballMoving” auf false gesetzt und nach einer Sekunde wieder zurück auf “true”. Dadurch steht der Ball nach dem Aufruf von ballReset() für eine Sekunde in der Mitte still.
@@ -105,8 +104,7 @@ Diese Ausgliederung behebt viele Test-Probleme. Jest konnte alle HTML-Objekte ni
 Nach dem 4 Sprint war es unser Ziel eine spielbare Version zu erhalten, welche keine Bugs mehr enthält und sauberen Code beinhaltet. Deshalb hatten wir die folgenden Issues für diesen Sprint festgelegt. 	
 
 
-### 5.Sprint 18.12.2019 – 15.01.2019
-* **Pongbar Bugfix**
+### 5.Sprint 18.12.2019 – 15.01.2020
 * **Implementierung CI- Server**
 * **Töne/Sound:** <br>
 Töne für das Abprallen des Balles, ein kleiner Jingle für den Spielstart, sowie ein kurzer Loop / Song als Hintergrundmusik wurden erstellt / komponiert.
@@ -117,6 +115,10 @@ CSS Keyframe Animation eines farbigen divs.
 Zu Beginn: 440 Survivor <br>
 Die Survivor sollten reduziert werden durch eine höhere Testabdeckung <br>
 Später: 260 Survivor
+
+### Abschlusssprint 15.01.2020 - 23.01.2020
+* **Abschlussarbeiten**
+
 
 ### Abweichungen vom normalen Scrum Prozess:
 **Sprint Review:** <br>
