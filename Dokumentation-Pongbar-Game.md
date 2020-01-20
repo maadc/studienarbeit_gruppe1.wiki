@@ -60,6 +60,7 @@ Das erste Test file wurde erstellt und die ersten Funktionen getestet.
 
 ### 3.Sprint 20.11.2019 – 04.12.2019
 * **Timer**
+Die Timer Funktion die während des Games die Zeit hochzählt wurde erstellt.
 * **Ball abprallen** <br>	
 In diesem Sprint ging es darum das Spiel durch kleine Features aufzupeppen und spielbar zu machen. Außerdem wurden Probleme der Balllogik in diesem Sprint nochmal überarbeitet. Am Ende des Sprints hatten wir unsere erste spielbare Version fertiggestellt. <br> 
 * **Ball Reset und Random Angle Funktion**<br>
