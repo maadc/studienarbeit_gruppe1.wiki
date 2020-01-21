@@ -29,7 +29,7 @@ Nachdem wir uns die Vor- und Nachteile der verschiedenen Frameworks angesehen ha
 * **Programmierumgebung festlegen**<br>
 Wir haben uns dafür entschieden, Visual Studio Code als Editor für unser Projekt zu verwenden. Damit wir alle auf einer selben Basis beginnen haben wir gemeinsam den Editor auf unseren PCs installiert und Branches angelegt.
 * **Entwicklung eines Designspikes** <br> mit Hilfe von HTML und CSS   
-* **Ball, Pongbar, Spielfeld, Timer und Zeitanzeige** <br>wurden mit Hilfe von HTML und CSS erstellt.
+* **Ball, Pongbar, Spielfeld, Counter und Timer** <br>wurden mit Hilfe von HTML und CSS erstellt.
 * **Semantik verbessert**
 * **Erstellung des Elm Referats** 	
  	
